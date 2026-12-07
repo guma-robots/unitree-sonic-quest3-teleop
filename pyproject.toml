@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "unitree-sonic-quest3-teleop"
+version = "1.0.0"
+description = "Zero-dependency serialized Quest 3 teleop frame simulator and declarative SONIC deployment pre-flight validator for Unitree humanoids."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [{name = "GUMA Robots Engineering", email = "opensource@lllrobots.com"}]
+
+[project.scripts]
+sonic-quest3-teleop = "sonic_quest3_teleop.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
