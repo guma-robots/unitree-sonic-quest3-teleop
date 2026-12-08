@@ -1,24 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 240" width="960" height="240">
   <rect width="960" height="240" rx="12" fill="#0b1120"/>
-  <text x="480" y="36" fill="#e2e8f0" font-size="18" font-weight="700" text-anchor="middle" font-family="sans-serif">Unitree SONIC Pre-Flight &amp; Quest 3 Serialized Frame Pipeline</text>
+  <text x="480" y="36" fill="#e2e8f0" font-size="18" font-weight="700" text-anchor="middle" font-family="sans-serif">unitree-sonic-quest3-teleop v1.1.0 — Loopback UDP, Watchdog &amp; URDF Limiter</text>
   <text x="480" y="60" fill="#94a3b8" font-size="12" text-anchor="middle" font-family="sans-serif">Offline Data Flow &amp; Zero-Dependency Validation Architecture</text>
   <rect x="23" y="88" width="212" height="104" rx="10" fill="#162033" stroke="#38bdf8" stroke-width="1.5"/>
-  <text x="129" y="126" fill="#f8fafc" font-size="14" font-weight="700" text-anchor="middle" font-family="sans-serif">1. Serialized Frame</text>
-  <text x="129" y="156" fill="#94a3b8" font-size="10.5" text-anchor="middle" font-family="sans-serif">schema v1.0 + strict bool</text>
+  <text x="129" y="126" fill="#f8fafc" font-size="14" font-weight="700" text-anchor="middle" font-family="sans-serif">1. UDP Loopback</text>
+  <text x="129" y="156" fill="#94a3b8" font-size="10.5" text-anchor="middle" font-family="sans-serif">127.0.0.1 · 30-120 Hz</text>
   <line x1="239" y1="140" x2="253" y2="140" stroke="#34d399" stroke-width="2"/>
   <polygon points="253,140 246,136 246,144" fill="#34d399"/>
   <rect x="257" y="88" width="212" height="104" rx="10" fill="#162033" stroke="#38bdf8" stroke-width="1.5"/>
-  <text x="363" y="126" fill="#f8fafc" font-size="14" font-weight="700" text-anchor="middle" font-family="sans-serif">2. Safety Bridge</text>
-  <text x="363" y="156" fill="#94a3b8" font-size="10.5" text-anchor="middle" font-family="sans-serif">E-Stop / Deadman / Clamp</text>
+  <text x="363" y="126" fill="#f8fafc" font-size="14" font-weight="700" text-anchor="middle" font-family="sans-serif">2. Runtime Watchdog</text>
+  <text x="363" y="156" fill="#94a3b8" font-size="10.5" text-anchor="middle" font-family="sans-serif">Timeout · Skew · Rate</text>
   <line x1="473" y1="140" x2="487" y2="140" stroke="#34d399" stroke-width="2"/>
   <polygon points="487,140 480,136 480,144" fill="#34d399"/>
   <rect x="491" y="88" width="212" height="104" rx="10" fill="#162033" stroke="#38bdf8" stroke-width="1.5"/>
-  <text x="597" y="126" fill="#f8fafc" font-size="14" font-weight="700" text-anchor="middle" font-family="sans-serif">3. SONIC Pre-Flight</text>
-  <text x="597" y="156" fill="#94a3b8" font-size="10.5" text-anchor="middle" font-family="sans-serif">0.90x limits + NIC check</text>
+  <text x="597" y="126" fill="#f8fafc" font-size="14" font-weight="700" text-anchor="middle" font-family="sans-serif">3. URDF XML Limiter</text>
+  <text x="597" y="156" fill="#94a3b8" font-size="10.5" text-anchor="middle" font-family="sans-serif">Exact 0.90x Pos &amp; Vel</text>
   <line x1="707" y1="140" x2="721" y2="140" stroke="#34d399" stroke-width="2"/>
   <polygon points="721,140 714,136 714,144" fill="#34d399"/>
   <rect x="725" y="88" width="212" height="104" rx="10" fill="#162033" stroke="#38bdf8" stroke-width="1.5"/>
-  <text x="831" y="126" fill="#f8fafc" font-size="14" font-weight="700" text-anchor="middle" font-family="sans-serif">4. Dry-Run Ready</text>
-  <text x="831" y="156" fill="#94a3b8" font-size="10.5" text-anchor="middle" font-family="sans-serif">MuJoCo + Hardware Gantry</text>
-  <text x="480" y="220" fill="#64748b" font-size="11" text-anchor="middle" font-family="sans-serif">Original diagram by GUMA Robots · Licensed under MIT (see repository LICENSE)</text>
+  <text x="831" y="126" fill="#f8fafc" font-size="14" font-weight="700" text-anchor="middle" font-family="sans-serif">4. Command / E-Stop</text>
+  <text x="831" y="156" fill="#94a3b8" font-size="10.5" text-anchor="middle" font-family="sans-serif">FORWARD_TARGET / ESTOP</text>
+  <text x="480" y="220" fill="#64748b" font-size="11" text-anchor="middle" font-family="sans-serif">Original diagram by GUMA Robots · Licensed under MIT License (commercial use included) (see repository LICENSE)</text>
 </svg>

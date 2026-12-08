@@ -1,18 +1,34 @@
 [build-system]
-requires = ["setuptools>=68"]
+requires = ["setuptools>=68", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "unitree-sonic-quest3-teleop"
-version = "1.0.0"
-description = "Zero-dependency serialized Quest 3 teleop frame simulator and declarative SONIC deployment pre-flight validator for Unitree humanoids."
+version = "1.1.0"
+description = "Zero-dependency local UDP loopback teleop safety bridge, runtime watchdog (DAMPING_ESTOP), standard URDF XML per-joint limiter, and SONIC pre-flight validator for Unitree humanoids."
 readme = "README.md"
 license = {text = "MIT"}
 requires-python = ">=3.10"
+dependencies = []
 authors = [{name = "GUMA Robots Engineering", email = "opensource@lllrobots.com"}]
+keywords = ["unitree", "unitree-g1", "unitree-h2", "teleoperation", "quest3", "urdf", "watchdog", "robotics", "guma-robots"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering",
+]
 
 [project.scripts]
 sonic-quest3-teleop = "sonic_quest3_teleop.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/guma-robots/unitree-sonic-quest3-teleop"
+Repository = "https://github.com/guma-robots/unitree-sonic-quest3-teleop"
+Documentation = "https://www.lllrobots.com/en/opensource-hub.html"
 
 [tool.setuptools.packages.find]
 where = ["src"]
