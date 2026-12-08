@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "unitree-sonic-quest3-teleop"
 version = "1.1.0"
-description = "Zero-dependency local UDP loopback teleop safety bridge, runtime watchdog (DAMPING_ESTOP), standard URDF XML per-joint limiter, and SONIC pre-flight validator for Unitree humanoids."
+description = "Real-time Meta Quest 3 + SONIC whole-body teleoperation bridge for Unitree G1 & H2-X with URDF joint limits and E-stop watchdog."
 readme = "README.md"
 license = {text = "MIT"}
 requires-python = ">=3.10"
