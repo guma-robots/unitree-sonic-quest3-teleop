@@ -241,7 +241,7 @@ class TestSonicQuest3Teleop(unittest.TestCase):
 
     # --- New v1.1.0 & zero-trust hardening tests (19..48) ---
     def test_19_version_and_exact_safety_scale(self):
-        self.assertEqual(__version__, "1.1.0")
+        self.assertEqual(__version__, "2.0.0")
         self.assertEqual(validate_safety_scale("0.90"), Fraction(9, 10))
         self.assertEqual(validate_safety_scale(0.90), Fraction(9, 10))
         with self.assertRaises(InputValidationError):

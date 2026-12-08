@@ -6,3 +6,5 @@ include COMMERCIAL_LICENSE.md
 recursive-include examples *.json *.urdf
 recursive-include docs *.svg
 recursive-include tests *.py
+include examples/*.xml
+include src/sonic_quest3_teleop/data/*.xml

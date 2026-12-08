@@ -4,23 +4,25 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "unitree-sonic-quest3-teleop"
-version = "1.1.0"
-description = "Real-time Meta Quest 3 + SONIC whole-body teleoperation bridge for Unitree G1 & H2-X with URDF joint limits and E-stop watchdog."
+version = "2.0.0"
+description = "Unitree G1 29-DoF upper-body Browser/WebXR teleop stack (7-DoF dual-arm IK, URDF 0.90x clamping, watchdog E-stop, MuJoCo & unitree_sdk2_python rt/arm_sdk) plus G1/H2-X URDF & SONIC preflight tools."
 readme = "README.md"
 license = {text = "MIT"}
 requires-python = ">=3.10"
 dependencies = []
 authors = [{name = "GUMA Robots Engineering", email = "opensource@lllrobots.com"}]
-keywords = ["unitree", "unitree-g1", "unitree-h2", "teleoperation", "quest3", "urdf", "watchdog", "robotics", "guma-robots"]
+keywords = ["unitree", "unitree-g1", "unitree-h2", "teleoperation", "quest3", "webxr", "inverse-kinematics", "mujoco", "urdf", "robotics"]
 classifiers = [
     "Development Status :: 4 - Beta",
     "License :: OSI Approved :: MIT License",
-    "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
     "Topic :: Scientific/Engineering",
 ]
+
+[project.optional-dependencies]
+mujoco = ["mujoco>=3.0"]
 
 [project.scripts]
 sonic-quest3-teleop = "sonic_quest3_teleop.cli:main"
@@ -28,7 +30,9 @@ sonic-quest3-teleop = "sonic_quest3_teleop.cli:main"
 [project.urls]
 Homepage = "https://github.com/guma-robots/unitree-sonic-quest3-teleop"
 Repository = "https://github.com/guma-robots/unitree-sonic-quest3-teleop"
-Documentation = "https://www.lllrobots.com/en/opensource-hub.html"
 
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[tool.setuptools.package-data]
+sonic_quest3_teleop = ["data/*.xml"]
