@@ -1,5 +1,3 @@
-> ⭐ **本仓库为全栈总仓 [GUMA Unitree Toolkit（`guma-unitree-devkit`）](https://github.com/guma-robots/guma-unitree-devkit) 的核心支柱模块** — Star 主仓一键获取面向宇树 G1 / H2-X / As2-W / B2-Ex 的全套开源工具链！
-
 <div align="center">
   <h1>Unitree SONIC &amp; Quest 3 全身遥操作桥接工具</h1>
   <p><strong>面向宇树 G1（29 自由度）与 H2-X（31 自由度）人形机器人的本地 <code>127.0.0.1</code> UDP 遥操作桥接（30–120 Hz）、URDF 逐关节 <code>0.90x</code> 软限位与断链急停看门狗。</strong></p>
@@ -48,18 +46,17 @@ sonic-quest3-teleop check-urdf examples/g1_29dof_synthetic.urdf --safety-scale 0
 ## ✨ 核心能力（`v1.1.0`）
 
 - **本地 UDP 回环遥操作桥（`transport_bridge.py`）**：`127.0.0.1` 真实 Socket 收发（`30–120 Hz`）、抖动统计、报文上限与异常自动锁存急停。
-- **线程安全运行时看门狗（`watchdog.py`）**：断链超时、单调序列号防重放、时钟偏移窗口、滑动窗口防洪限流、锁存 **`DAMPING_ESTOP`** 与复位后死人开关释放重武装门控。
+- **线程安全运行时看门狗（`watchdog.py`）**：断链超时、单调序列号防重放、时钟偏移窗口、滑动窗口防洪限流、锁存 **`DAMPING_ESTOP`** 与复位后死人开关释放重武装检查。
 - **标准 URDF XML 逐关节限位器（`urdf_limits.py`）**：解析标准 URDF `<limit>` 并按精确有理数执行 `0.90x` 位置/速度软钳位，内置宇树 G1（29-DoF）与 H2-X（31-DoF）示例 URDF。
 
-## 🚀 商业软件与整机支持
-
-需要商业级多机部署、**[GUMA Robots Studio](https://www.lllrobots.com/studio.html?utm_source=github&utm_medium=readme_zh&utm_campaign=unitree-sonic-quest3-teleop)** / **[GUMA Motion Studio](https://www.lllrobots.com/motion-studio.html?utm_source=github&utm_medium=readme_zh&utm_campaign=unitree-sonic-quest3-teleop)** 或宇树 G1 EDU / H2-X 整机采购报价？
-
-- **免登录 3D 云沙箱**：<https://www.lllrobots.com/studio-demo/?lang=zh&utm_source=github&utm_medium=readme_zh&utm_campaign=unitree-sonic-quest3-teleop>
-- **获取 1 个工作日内正式书面报价**：<https://www.lllrobots.com/contact.html?source=g1-edu&utm_source=github&utm_medium=readme_zh&utm_campaign=unitree-sonic-quest3-teleop#rfq-form>
-- **热线**：`+86 400-160-6010` · **海外 WhatsApp**：[+86 199 0379 9558](https://wa.me/8619903799558?text=Hi%20GUMA%20Robots%2C%20I%20found%20unitree-sonic-quest3-teleop%20on%20GitHub%20and%20would%20like%20a%20Unitree%20G1%20EDU%20quote.)
+本仓库是开源工具箱 **[GUMA Unitree Toolkit（`guma-unitree-devkit`）](https://github.com/guma-robots/guma-unitree-devkit)** 的核心模块之一。
 
 ## ⚠️ 安全边界说明
 
 - `loopback-demo` 严格仅在 `127.0.0.1` 本地回环运行，不向外部局域网或真机电机发包；内置 URDF 为保守合成示例参数。
-- 物理真机部署前请务必核对宇树官方 SKU 手册、完成 `unitree_mujoco` 仿真演练、接入硬件急停开关并挂好龙门保护吊架。本仓库按 **MIT 协议**（[`LICENSE`](LICENSE)）开源。
+- 物理真机部署前请务必核对宇树官方 SKU 手册、完成 `unitree_mujoco` 仿真演练、接入硬件急停开关并挂好龙门保护吊架。
+
+## 📄 开源协议与维护方
+
+本项目按 **MIT 协议**（[`LICENSE`](LICENSE)）开源。
+由 [GUMA Robots](https://www.lllrobots.com/) 维护 — 商业车队与动作软件：GUMA Robots Studio &amp; GUMA Motion Studio。
